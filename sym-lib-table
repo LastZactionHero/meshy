@@ -3,4 +3,5 @@
   (lib (name "2025-09-02_15-35-51")(type "KiCad")(uri "${KIPRJMOD}/libraries/2337019_1/2025-09-02_15-35-51.kicad_sym")(options "")(descr ""))
   (lib (name "2025-09-02_14-53-20")(type "KiCad")(uri "${KIPRJMOD}/libraries/317990687/2025-09-02_14-53-20.kicad_sym")(options "")(descr ""))
   (lib (name "2025-09-02_15-47-46")(type "KiCad")(uri "${KIPRJMOD}/libraries/TLV77333PDBVR/2025-09-02_15-47-46.kicad_sym")(options "")(descr ""))
+  (lib (name "2025-09-03_03-47-26")(type "KiCad")(uri "${KIPRJMOD}/libraries/22AMVBAR/2025-09-03_03-47-26.kicad_sym")(options "")(descr ""))
 )
